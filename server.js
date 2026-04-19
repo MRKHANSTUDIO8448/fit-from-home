@@ -1,0 +1,1 @@
+const express = require('express');\nconst app = express();\n\napp.use(express.json());\n\nconst PORT = process.env.PORT || 5000;\n\napp.listen(PORT, () => {\n    console.log(`Server is running on port ${PORT}`);\n});
